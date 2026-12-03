@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 208 312">
+  <!-- хвост -->
+  <ellipse cx="176" cy="180" rx="16" ry="44" transform="rotate(28 176 180)" fill="#8d99ae"/>
+  <ellipse cx="190" cy="146" rx="12" ry="18" transform="rotate(28 190 146)" fill="#dfe4ea"/>
+
+  <!-- ноги -->
+  <rect x="78" y="262" width="18" height="42" rx="8" fill="#6c7585"/>
+  <rect x="112" y="262" width="18" height="42" rx="8" fill="#6c7585"/>
+  <ellipse cx="87" cy="302" rx="14" ry="8" fill="#5b616d"/>
+  <ellipse cx="121" cy="302" rx="14" ry="8" fill="#5b616d"/>
+
+  <!-- овечья шкура -->
+  <g fill="#f4efe6" stroke="#ddd3c2" stroke-width="2">
+    <circle cx="104" cy="196" r="48"/>
+    <circle cx="70" cy="184" r="26"/>
+    <circle cx="138" cy="184" r="26"/>
+    <circle cx="82" cy="232" r="26"/>
+    <circle cx="126" cy="232" r="26"/>
+    <circle cx="104" cy="152" r="26"/>
+  </g>
+
+  <!-- прореха, где виден волк -->
+  <ellipse cx="104" cy="200" rx="24" ry="32" fill="#5b616d"/>
+  <path d="M94 182 L100 194 L94 206 L102 218" stroke="#8d99ae" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <path d="M114 182 L108 194 L114 206 L106 218" stroke="#8d99ae" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <path d="M84 168 Q72 200 84 236 Q92 232 94 224 Q86 200 92 172 Z" fill="#f4efe6" stroke="#ddd3c2" stroke-width="2"/>
+  <path d="M124 168 Q136 200 124 236 Q116 232 114 224 Q122 200 116 172 Z" fill="#f4efe6" stroke="#ddd3c2" stroke-width="2"/>
+
+  <!-- лапы -->
+  <circle cx="58" cy="210" r="10" fill="#6c7585"/>
+  <circle cx="150" cy="210" r="10" fill="#6c7585"/>
+
+  <!-- капюшон из шкуры вокруг головы -->
+  <g fill="#f4efe6" stroke="#ddd3c2" stroke-width="2">
+    <circle cx="66" cy="72" r="13"/><circle cx="78" cy="54" r="13"/>
+    <circle cx="104" cy="46" r="13"/><circle cx="130" cy="54" r="13"/>
+    <circle cx="142" cy="72" r="13"/><circle cx="148" cy="94" r="13"/>
+    <circle cx="60" cy="94" r="13"/>
+  </g>
+
+  <!-- уши -->
+  <path d="M78 74 L72 38 L98 58 Z" fill="#8d99ae"/>
+  <path d="M130 74 L136 38 L110 58 Z" fill="#8d99ae"/>
+  <path d="M80 66 L77 46 L92 57 Z" fill="#5b616d"/>
+  <path d="M128 66 L131 46 L116 57 Z" fill="#5b616d"/>
+
+  <!-- голова -->
+  <circle cx="104" cy="92" r="32" fill="#8d99ae"/>
+
+  <!-- глаза-хитрецы -->
+  <ellipse cx="91" cy="88" rx="7" ry="6" fill="#ffd166"/>
+  <ellipse cx="117" cy="88" rx="7" ry="6" fill="#ffd166"/>
+  <rect x="89.5" y="83" width="3" height="10" rx="1.5" fill="#2b2b2b"/>
+  <rect x="115.5" y="83" width="3" height="10" rx="1.5" fill="#2b2b2b"/>
+  <path d="M80 78 L100 84" stroke="#4a4f59" stroke-width="4" stroke-linecap="round"/>
+  <path d="M128 78 L108 84" stroke="#4a4f59" stroke-width="4" stroke-linecap="round"/>
+
+  <!-- морда -->
+  <ellipse cx="104" cy="106" rx="19" ry="13" fill="#b7bec9"/>
+  <ellipse cx="104" cy="99" rx="7" ry="5" fill="#2b2b2b"/>
+  <path d="M88 114 Q104 124 120 114" stroke="#4a4f59" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <path d="M94 117 L97 126 L101 118 Z" fill="#ffffff"/>
+  <path d="M114 117 L111 126 L107 118 Z" fill="#ffffff"/>
+
+  <!-- магнит с лидами -->
+  <g transform="rotate(-20 154 200)">
+    <path d="M138 196 a16 16 0 1 1 32 0 v14 h-9 v-14 a7 7 0 1 0 -14 0 v14 h-9 Z" fill="#d62828"/>
+    <rect x="138" y="210" width="9" height="7" fill="#e9edf2"/>
+    <rect x="161" y="210" width="9" height="7" fill="#e9edf2"/>
+  </g>
+  <g>
+    <rect x="92" y="176" width="16" height="20" rx="2" transform="rotate(-14 100 186)" fill="#ffffff" stroke="#cfc4b0" stroke-width="1.5"/>
+    <rect x="112" y="170" width="16" height="20" rx="2" transform="rotate(10 120 180)" fill="#ffffff" stroke="#cfc4b0" stroke-width="1.5"/>
+    <path d="M96 182 h8 M96 187 h8 M116 176 h8 M116 181 h8" stroke="#b7bec9" stroke-width="2"/>
+  </g>
+</svg>

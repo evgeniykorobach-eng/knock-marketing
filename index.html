@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Кто стучится в маркетинг?</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<main class="app">
+
+  <!-- Стартовый экран -->
+  <section id="screen-start" class="screen screen--start">
+    <div class="card start-card">
+      <div class="scene scene--static" aria-hidden="true">
+        <img class="scene-bg" id="start-scene" alt="">
+        <img class="guard" id="start-guard" alt="">
+        <div class="door-wrap">
+          <img class="door-leaf" id="start-door" alt="">
+        </div>
+      </div>
+      <div class="start-body">
+        <h1 id="start-title"></h1>
+        <p id="start-intro" class="start-intro"></p>
+        <button id="btn-start" class="btn btn--primary btn--big" type="button"></button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Игровой экран -->
+  <section id="screen-game" class="screen screen--game" hidden>
+    <div class="scene" id="scene">
+      <img class="scene-bg" id="scene-bg" alt="Новогодняя комната с ёлкой и дверью">
+      <img class="guard" id="guard" alt="Бэби-козлёнок охраняет дверь">
+      <div class="door-wrap" id="door-wrap">
+        <img class="door-character" id="character" alt="">
+        <img class="door-silhouette" id="silhouette" alt="Силуэт гостя за дверью">
+        <img class="door-leaf" id="door" alt="Дверь">
+      </div>
+      <div class="knock" id="knock">Тук-тук!</div>
+    </div>
+
+    <div class="panel">
+      <div class="panel-top">
+        <span class="chip" id="progress"></span>
+        <span class="chip chip--score" id="score-chip"></span>
+      </div>
+      <div class="timer" id="timer">
+        <div class="timer-track"><div class="timer-fill" id="timer-fill"></div></div>
+        <span class="timer-num" id="timer-num"></span>
+      </div>
+      <div class="replica">
+        <span class="replica-label" id="guest-label">Гость за дверью:</span>
+        <p id="replica-text"></p>
+      </div>
+      <p class="panel-label" id="ask-title"></p>
+      <div class="questions" id="questions"></div>
+      <p class="panel-label" id="decide-title"></p>
+      <div class="decisions">
+        <button id="btn-open" class="btn btn--open" type="button"><span id="open-text"></span></button>
+        <button id="btn-close" class="btn btn--close" type="button"><span id="close-text"></span></button>
+      </div>
+      <div class="result" id="result" hidden aria-live="polite"></div>
+    </div>
+  </section>
+
+  <!-- Финальный экран -->
+  <section id="screen-final" class="screen screen--final" hidden>
+    <div class="card final-card">
+      <h2 id="final-title"></h2>
+      <div class="final-score">
+        <span id="final-score-num"></span>
+        <span class="final-score-label" id="final-score-label"></span>
+      </div>
+      <p id="final-ending" class="final-ending"></p>
+      <h3 id="wolves-title"></h3>
+      <p id="wolves-note" class="wolves-note"></p>
+      <div id="wolves-list" class="wolves-list"></div>
+      <div class="final-actions">
+        <a id="offer-btn" class="btn btn--primary btn--big" href="#" target="_blank" rel="noopener"></a>
+        <button id="btn-replay" class="btn btn--ghost btn--big" type="button"></button>
+      </div>
+    </div>
+  </section>
+
+</main>
+<script src="config.js"></script>
+<script src="game.js"></script>
+</body>
+</html>

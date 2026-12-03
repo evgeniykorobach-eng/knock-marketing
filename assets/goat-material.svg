@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 208 312">
+  <!-- хвостик -->
+  <circle cx="146" cy="206" r="8" fill="#f6f1e6"/>
+
+  <!-- ножки -->
+  <rect x="82" y="272" width="14" height="34" rx="7" fill="#efe7d8"/>
+  <rect x="112" y="272" width="14" height="34" rx="7" fill="#efe7d8"/>
+  <rect x="82" y="300" width="14" height="8" rx="3" fill="#8a5a36"/>
+  <rect x="112" y="300" width="14" height="8" rx="3" fill="#8a5a36"/>
+
+  <!-- тело -->
+  <ellipse cx="104" cy="226" rx="46" ry="40" fill="#f6f1e6"/>
+
+  <!-- уши -->
+  <ellipse cx="62" cy="134" rx="12" ry="20" transform="rotate(18 62 134)" fill="#f1e9d9"/>
+  <ellipse cx="146" cy="134" rx="12" ry="20" transform="rotate(-18 146 134)" fill="#f1e9d9"/>
+  <ellipse cx="64" cy="136" rx="6" ry="11" transform="rotate(18 64 136)" fill="#f3d9c8"/>
+  <ellipse cx="144" cy="136" rx="6" ry="11" transform="rotate(-18 144 136)" fill="#f3d9c8"/>
+
+  <!-- голова -->
+  <circle cx="104" cy="140" r="40" fill="#f6f1e6"/>
+
+  <!-- наушники -->
+  <path d="M66 122 Q104 100 142 122" stroke="#d62828" stroke-width="7" fill="none" stroke-linecap="round"/>
+  <circle cx="62" cy="132" r="10" fill="#d62828"/>
+  <circle cx="146" cy="132" r="10" fill="#d62828"/>
+  <circle cx="62" cy="132" r="5" fill="#f4a261"/>
+  <circle cx="146" cy="132" r="5" fill="#f4a261"/>
+
+  <!-- глаза -->
+  <circle cx="90" cy="136" r="9" fill="#ffffff"/>
+  <circle cx="118" cy="136" r="9" fill="#ffffff"/>
+  <circle cx="91" cy="137" r="4.5" fill="#2f2a26"/>
+  <circle cx="117" cy="137" r="4.5" fill="#2f2a26"/>
+  <circle cx="93" cy="134" r="1.8" fill="#ffffff"/>
+  <circle cx="119" cy="134" r="1.8" fill="#ffffff"/>
+
+  <!-- мордочка -->
+  <ellipse cx="104" cy="156" rx="17" ry="11" fill="#f1e9d9"/>
+  <circle cx="98" cy="154" r="1.8" fill="#b08968"/>
+  <circle cx="110" cy="154" r="1.8" fill="#b08968"/>
+  <path d="M96 160 Q104 166 112 160" stroke="#8a5a36" stroke-width="3" fill="none" stroke-linecap="round"/>
+
+  <!-- румянец -->
+  <ellipse cx="72" cy="152" rx="6" ry="3.5" fill="#f3b8a0" opacity=".6"/>
+  <ellipse cx="136" cy="152" rx="6" ry="3.5" fill="#f3b8a0" opacity=".6"/>
+
+  <!-- шарф -->
+  <rect x="66" y="176" width="76" height="18" rx="9" fill="#e76f51"/>
+  <rect x="82" y="176" width="6" height="18" fill="#fff6df"/>
+  <rect x="120" y="176" width="6" height="18" fill="#fff6df"/>
+  <rect x="112" y="190" width="18" height="30" rx="8" transform="rotate(8 121 205)" fill="#e76f51"/>
+  <rect x="117" y="194" width="6" height="24" rx="3" transform="rotate(8 120 206)" fill="#fff6df"/>
+
+  <!-- планшет с чек-листом -->
+  <rect x="74" y="192" width="60" height="54" rx="6" fill="#b08968"/>
+  <rect x="80" y="198" width="48" height="42" rx="3" fill="#ffffff"/>
+  <rect x="96" y="188" width="16" height="10" rx="4" fill="#8a5a36"/>
+  <path d="M86 210 l4 4 7 -8" stroke="#2d6a4f" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="101" y="208" width="22" height="4" rx="2" fill="#cfc4b0"/>
+  <path d="M86 222 l4 4 7 -8" stroke="#2d6a4f" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="101" y="220" width="22" height="4" rx="2" fill="#cfc4b0"/>
+  <path d="M86 234 l4 4 7 -8" stroke="#2d6a4f" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="101" y="232" width="22" height="4" rx="2" fill="#cfc4b0"/>
+
+  <!-- копытца держат планшет -->
+  <circle cx="76" cy="222" r="9" fill="#efe7d8"/>
+  <circle cx="132" cy="222" r="9" fill="#efe7d8"/>
+</svg>

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 208 312">
+  <!-- полотно двери с вырезанным окном -->
+  <path fill-rule="evenodd" fill="#9c6644" stroke="#6f4a2f" stroke-width="4"
+        d="M12 308 L12 64 Q12 16 60 16 L148 16 Q196 16 196 64 L196 308 Z
+           M64 132 L64 88 Q64 52 104 52 Q144 52 144 88 L144 132 Z"/>
+  <!-- лёгкая морозная дымка на стекле -->
+  <path d="M64 132 L64 88 Q64 52 104 52 Q144 52 144 88 L144 132 Z"
+        fill="#ffffff" fill-opacity=".1"/>
+  <!-- рама и переплёт окна -->
+  <path d="M64 132 L64 88 Q64 52 104 52 Q144 52 144 88 L144 132 Z"
+        fill="none" stroke="#6f4a2f" stroke-width="6"/>
+  <path d="M104 56 V132 M68 94 H140" stroke="#6f4a2f" stroke-width="4" fill="none"/>
+
+  <!-- доски (с разрывом у окна) -->
+  <path d="M58 30 V306 M150 30 V306" stroke="#84552f" stroke-width="3" opacity=".55" fill="none"/>
+  <path d="M104 22 V46 M104 138 V306" stroke="#84552f" stroke-width="3" opacity=".55" fill="none"/>
+
+  <!-- филёнки -->
+  <rect x="30" y="152" width="62" height="128" rx="10" fill="#8f5a33" stroke="#7f5539" stroke-width="3"/>
+  <rect x="116" y="152" width="62" height="128" rx="10" fill="#8f5a33" stroke="#7f5539" stroke-width="3"/>
+
+  <!-- венок -->
+  <g>
+    <circle cx="130" cy="216" r="9" fill="#2d6a4f"/><circle cx="125" cy="231" r="9" fill="#35785a"/>
+    <circle cx="113" cy="240" r="9" fill="#2d6a4f"/><circle cx="95" cy="240" r="9" fill="#35785a"/>
+    <circle cx="83" cy="231" r="9" fill="#2d6a4f"/><circle cx="78" cy="216" r="9" fill="#35785a"/>
+    <circle cx="83" cy="201" r="9" fill="#2d6a4f"/><circle cx="95" cy="192" r="9" fill="#35785a"/>
+    <circle cx="113" cy="192" r="9" fill="#2d6a4f"/><circle cx="125" cy="201" r="9" fill="#35785a"/>
+    <circle cx="122" cy="206" r="3" fill="#e63946"/><circle cx="86" cy="222" r="3" fill="#e63946"/>
+    <circle cx="118" cy="234" r="3" fill="#e63946"/><circle cx="90" cy="196" r="3" fill="#e63946"/>
+    <path d="M104 246 L92 238 L94 252 Z" fill="#d62828"/>
+    <path d="M104 246 L116 238 L114 252 Z" fill="#d62828"/>
+    <circle cx="104" cy="246" r="4" fill="#b21e1e"/>
+  </g>
+
+  <!-- ручка и петли -->
+  <circle cx="178" cy="180" r="7" fill="#ffd166" stroke="#b8892e" stroke-width="2"/>
+  <rect x="9" y="76" width="7" height="26" rx="3" fill="#5c3a1e"/>
+  <rect x="9" y="236" width="7" height="26" rx="3" fill="#5c3a1e"/>
+</svg>

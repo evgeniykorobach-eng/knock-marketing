@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 208 312">
+  <!-- тёмный проём -->
+  <rect x="12" y="16" width="184" height="292" fill="#1f150e"/>
+
+  <!-- фигура гостя -->
+  <g fill="#4a5160">
+    <path d="M60 308 L60 196 Q60 148 104 148 Q148 148 148 196 L148 308 Z"/>
+    <circle cx="104" cy="106" r="30"/>
+  </g>
+
+  <!-- мешок за плечом -->
+  <circle cx="152" cy="176" r="22" fill="#3a332b"/>
+
+  <!-- новогодний колпак -->
+  <path d="M78 92 Q94 48 134 56 Q150 60 146 74 L142 82 Q112 64 90 82 Z" fill="#c1272d"/>
+  <rect x="74" y="86" width="60" height="15" rx="7.5" fill="#f4efe6"/>
+  <circle cx="144" cy="66" r="9" fill="#f4efe6"/>
+
+  <!-- глаза -->
+  <circle cx="94" cy="106" r="3.5" fill="#ffd166" opacity=".7"/>
+  <circle cx="114" cy="106" r="3.5" fill="#ffd166" opacity=".7"/>
+</svg>
