@@ -10,6 +10,7 @@
   var els = {
     screens: {
       start: $('screen-start'),
+      rules: $('screen-rules'),
       game: $('screen-game'),
       final: $('screen-final')
     },
@@ -19,6 +20,10 @@
     startTitle: $('start-title'),
     startIntro: $('start-intro'),
     btnStart: $('btn-start'),
+    rulesTitle: $('rules-title'),
+    rulesList: $('rules-list'),
+    btnPlay: $('btn-play'),
+    btnVoice: $('btn-voice'),
     sceneBg: $('scene-bg'),
     guard: $('guard'),
     doorWrap: $('door-wrap'),
@@ -80,9 +85,64 @@
     window.scrollTo(0, 0);
   }
 
+  /* ---------- экран правил и озвучка ---------- */
+
+  function pluralize(n, forms) {
+    var d = n % 10;
+    var h = n % 100;
+    if (d === 1 && h !== 11) return forms[0];
+    if (d >= 2 && d <= 4 && (h < 12 || h > 14)) return forms[1];
+    return forms[2];
+  }
+
+  function rulesTexts() {
+    var total = Math.min(cfg.guestsCount, cfg.guests.length);
+    var map = {
+      total: total,
+      guestsWord: pluralize(total, ['гость', 'гостя', 'гостей']),
+      seconds: cfg.roundSeconds,
+      secondsWord: pluralize(cfg.roundSeconds, ['секунда', 'секунды', 'секунд'])
+    };
+    return cfg.rules.items.map(function (item) { return fmt(item, map); });
+  }
+
+  function showRules() {
+    var items = rulesTexts();
+    els.rulesTitle.textContent = cfg.rules.title;
+    els.rulesList.innerHTML = '';
+    items.forEach(function (text) {
+      els.rulesList.appendChild(el('li', null, text));
+    });
+    els.btnPlay.textContent = cfg.rules.playButton;
+    els.btnVoice.textContent = cfg.rules.voiceButton;
+    els.btnVoice.hidden = !cfg.rules.voiceEnabled;
+    showScreen('rules');
+    speakRules();
+  }
+
+  function speakRules() {
+    if (!cfg.rules.voiceEnabled) return;
+    if (!('speechSynthesis' in window)) return;
+    try {
+      window.speechSynthesis.cancel();
+      var text = cfg.rules.voiceIntro + ' ' + rulesTexts().join(' ') + ' ' + cfg.rules.voiceOutro;
+      var utterance = new SpeechSynthesisUtterance(text);
+      utterance.lang = 'ru-RU';
+      utterance.rate = 1;
+      window.speechSynthesis.speak(utterance);
+    } catch (e) { /* озвучка недоступна — правила остаются на экране */ }
+  }
+
+  function stopSpeaking() {
+    if ('speechSynthesis' in window) {
+      try { window.speechSynthesis.cancel(); } catch (e) { /* noop */ }
+    }
+  }
+
   /* ---------- игровой процесс ---------- */
 
   function startGame() {
+    stopSpeaking();
     stopTimer();
     clearTimeout(knockTimeout);
     state = {
@@ -411,7 +471,9 @@
     els.guard.src = cfg.assets.guard;
     els.silhouette.src = cfg.assets.silhouette;
 
-    els.btnStart.addEventListener('click', startGame);
+    els.btnStart.addEventListener('click', showRules);
+    els.btnPlay.addEventListener('click', startGame);
+    els.btnVoice.addEventListener('click', speakRules);
     els.btnOpen.addEventListener('click', function () { onDecision(true); });
     els.btnClose.addEventListener('click', function () { onDecision(false); });
     els.btnReplay.addEventListener('click', startGame);
